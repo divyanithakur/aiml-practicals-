@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AIML Practicals
 
 - Experiment 01: BFS
@@ -25,3 +26,6 @@ Notes:
 - Experiment 5 is intentionally not invented; add its official code after obtaining Assignment No. 5.
 - Experiment 6 needs a Titanic CSV named `titanic.csv` beside the script.
 - Assignments 7/8 and 10/12 have matching problem statements in the provided PDFs, so their implementations are equivalent.
+=======
+# aiml-practicals-
+>>>>>>> cd77f3811557a59a9ba2293ffcd993369e6b0927
